@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vtech Aurelia is a luxury restaurant website template with reservations, menus, chef profiles, gallery, offers, and contact details.">
+  <title>Vtech Aurelia | Fine Dining Restaurant</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="site-header">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a class="logo" href="#home" aria-label="Vtech Aurelia home">
+        <span class="logo-mark">VA</span>
+        <span>Vtech Aurelia</span>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#menu">Menu</a>
+        <a class="nav-link" href="#reservation">Reservations</a>
+        <a class="nav-link" href="#gallery">Gallery</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home" aria-label="Restaurant hero">
+      <div class="hero-media"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow reveal-up">Michelin-Inspired Fine Dining</p>
+        <h1 class="reveal-up">An Evening of Fire, Velvet, and Golden Flavor</h1>
+        <p class="hero-copy reveal-up">Vtech Aurelia blends seasonal ingredients, old-world technique, and modern luxury into a dining experience made to linger.</p>
+        <div class="hero-actions reveal-up">
+          <a class="btn btn-primary" href="#reservation">Book a Table</a>
+          <a class="btn btn-ghost" href="#menu">View Menu</a>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section">
+        <span></span>
+      </a>
+    </section>
+
+    <section class="about section section-pad" id="about">
+      <div class="container split-layout">
+        <div class="section-copy reveal">
+          <p class="eyebrow">Our Story</p>
+          <h2>Luxury dining with warmth at its center.</h2>
+          <p>Founded by restaurateurs who believe refinement should never feel distant, Vtech Aurelia celebrates the intimacy of a perfectly timed meal. Every plate is built around local produce, hand-selected seafood, aged cuts, and cellar-worthy pairings.</p>
+          <p>Our mission is simple: create a dining room where craft, comfort, and celebration meet in every detail, from the first greeting to the final pour.</p>
+          <div class="stats-grid">
+            <div><strong>14</strong><span>Years of craft</span></div>
+            <div><strong>38</strong><span>Seasonal dishes</span></div>
+            <div><strong>4.9</strong><span>Guest rating</span></div>
+          </div>
+        </div>
+        <div class="about-images reveal">
+          <img class="about-img-main" src="https://images.unsplash.com/photo-1551218808-94e220e084d2?auto=format&fit=crop&w=1000&q=85" alt="Chef plating an elegant dish">
+          <img class="about-img-float" src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=700&q=85" alt="Elegant restaurant dining room">
+        </div>
+      </div>
+    </section>
+
+    <section class="why section section-pad" id="why">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Why Choose Us</p>
+          <h2>Every detail earns its place.</h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card reveal">
+            <i data-lucide="leaf"></i>
+            <h3>Quality Ingredients</h3>
+            <p>Peak-season produce, artisan dairy, dry-aged beef, and sustainable seafood selected daily.</p>
+          </article>
+          <article class="feature-card reveal">
+            <i data-lucide="chef-hat"></i>
+            <h3>Experienced Chefs</h3>
+            <p>A precise culinary team trained in French technique, live-fire cooking, and modern plating.</p>
+          </article>
+          <article class="feature-card reveal">
+            <i data-lucide="sparkles"></i>
+            <h3>Cozy Atmosphere</h3>
+            <p>Velvet seating, candlelight, walnut textures, and a polished room made for conversation.</p>
+          </article>
+          <article class="feature-card reveal">
+            <i data-lucide="timer"></i>
+            <h3>Fast Service</h3>
+            <p>Graceful pacing, attentive hosts, and reservations managed with quiet precision.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="offers section section-pad" id="offers">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Featured Dishes</p>
+          <h2>Seasonal signatures and private-table offers.</h2>
+        </div>
+        <div class="offer-grid">
+          <article class="offer-card reveal">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85" alt="Grilled premium steak">
+            <div>
+              <span class="badge">Chef's Table</span>
+              <h3>Oak-Fired Ribeye Tasting</h3>
+              <p>Three-course steak experience with cellar pairing and tableside sauce service.</p>
+              <strong>$118 per guest</strong>
+            </div>
+          </article>
+          <article class="offer-card reveal">
+            <img src="https://images.unsplash.com/photo-1559847844-5315695dadae?auto=format&fit=crop&w=900&q=85" alt="Luxury seafood dish">
+            <div>
+              <span class="badge">Limited</span>
+              <h3>Golden Hour Seafood Plateau</h3>
+              <p>Chilled oysters, lobster, prawns, citrus pearls, and champagne mignonette.</p>
+              <strong>$92</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="menu section section-pad" id="menu">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Our Menu</p>
+          <h2>A curated menu for memorable nights.</h2>
+        </div>
+        <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories">
+          <button class="tab-btn active" type="button" data-filter="all">All</button>
+          <button class="tab-btn" type="button" data-filter="starters">Starters</button>
+          <button class="tab-btn" type="button" data-filter="mains">Main Courses</button>
+          <button class="tab-btn" type="button" data-filter="desserts">Desserts</button>
+          <button class="tab-btn" type="button" data-filter="drinks">Drinks</button>
+          <button class="tab-btn" type="button" data-filter="offers">Special Offers</button>
+        </div>
+        <div class="menu-grid">
+          <article class="menu-card reveal" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=700&q=85" alt="Burrata with tomatoes">
+            <div class="menu-card-body">
+              <div><h3>Heirloom Burrata</h3><span>$24</span></div>
+              <p>Charred tomatoes, basil oil, sourdough crumble, and aged balsamic.</p>
+            </div>
+          </article>
+          <article class="menu-card reveal" data-category="starters">
+            <img src="https://images.unsplash.com/photo-1604909052743-94e838986d24?auto=format&fit=crop&w=700&q=85" alt="Seared scallops starter">
+            <div class="menu-card-body">
+              <div><h3>Seared Diver Scallops</h3><span>$32</span></div>
+              <p>Cauliflower silk, brown butter, trout roe, and preserved lemon.</p>
+            </div>
+          </article>
+          <article class="menu-card reveal" data-category="mains">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=85" alt="Handmade pasta">
+            <div class="menu-card-body">
+              <div><h3>Truffle Tagliatelle</h3><span>$38</span></div>
+              <p>Hand-cut pasta, black truffle, parmesan cream, and chive blossom.</p>
+            </div>
+          </article>
+          <article class="menu-card reveal" data-category="mains">
+            <img src="https://images.unsplash.com/photo-1546833999-b9f581a1996d?auto=format&fit=crop&w=700&q=85" alt="Steak main course">
+            <div class="menu-card-body">
+              <div><h3>Dry-Aged Filet</h3><span>$64</span></div>
+              <p>Potato pavé, roasted shallot jus, wild mushrooms, and sea salt.</p>
+            </div>
+          </article>
+          <article class="menu-card reveal" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=700&q=85" alt="Chocolate dessert">
+            <div class="menu-card-body">
+              <div><h3>Velvet Chocolate Torte</h3><span>$18</span></div>
+              <p>Dark chocolate ganache, espresso soil, mascarpone, and gold leaf.</p>
+            </div>
+          </article>
+          <article class="menu-card reveal" data-category="desserts">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=700&q=85" alt="Berry panna cotta">
+            <div class="menu-card-body">
+              <div><h3>Rose Panna Cotta</h3><span>$16</span></div>
+              <p>Raspberry veil, pistachio praline, and orange blossom syrup.</p>
+            </div>
+          </article>
+          <article class="menu-card reveal" data-category="drinks">
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=700&q=85" alt="Craft cocktail">
+            <div class="menu-card-body">
+              <div><h3>Aurelia Old Fashioned</h3><span>$21</span></div>
+              <p>Single barrel bourbon, saffron bitters, orange oil, and smoked cedar.</p>
+            </div>
+          </article>
+          <article class="menu-card reveal" data-category="offers">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=700&q=85" alt="Chef tasting menu">
+            <div class="menu-card-body">
+              <div><h3>Seven-Course Tasting</h3><span>$145</span></div>
+              <p>A seasonal progression with optional sommelier wine pairing.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="reservation section section-pad" id="reservation">
+      <div class="container reservation-layout">
+        <div class="section-copy reveal">
+          <p class="eyebrow">Reservations</p>
+          <h2>Reserve your table for an unforgettable evening.</h2>
+          <p>Tell us when you would like to dine, and our host team will confirm your reservation shortly. For private rooms or tasting menus, include a note with your preferred experience.</p>
+        </div>
+        <form class="reservation-form reveal" id="reservation-form" novalidate>
+          <div class="form-grid">
+            <label>Full Name<input type="text" name="name" placeholder="Your name" required></label>
+            <label>Email<input type="email" name="email" placeholder="you@example.com" required></label>
+            <label>Phone<input type="tel" name="phone" placeholder="+2348068578671" required></label>
+            <label>Date<input type="date" name="date" required></label>
+            <label>Time<input type="time" name="time" required></label>
+            <label>Guests<input type="number" name="guests" min="1" max="20" placeholder="2" required></label>
+          </div>
+          <label>Special Requests<textarea name="requests" rows="4" placeholder="Allergies, celebration notes, seating preferences"></textarea></label>
+          <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+          <button class="btn btn-primary" type="submit">Request Reservation</button>
+        </form>
+      </div>
+    </section>
+
+    <section class="chefs section section-pad" id="chefs">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Meet The Chefs</p>
+          <h2>The hands behind the evening.</h2>
+        </div>
+        <div class="chef-grid">
+          <article class="chef-card reveal">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=85" alt="Executive Chef Adrian Moreau">
+            <div><h3>Adrian Moreau</h3><span>Executive Chef</span><p>Known for precise French technique, open-fire sauces, and restrained luxury.</p></div>
+          </article>
+          <article class="chef-card reveal">
+            <img src="https://images.unsplash.com/photo-1595273670150-bd0c3c392e46?auto=format&fit=crop&w=700&q=85" alt="Pastry Chef Celeste Rowan">
+            <div><h3>Celeste Rowan</h3><span>Pastry Chef</span><p>Builds architectural desserts with floral notes, chocolate, and seasonal fruit.</p></div>
+          </article>
+          <article class="chef-card reveal">
+            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?auto=format&fit=crop&w=700&q=85" alt="Sous Chef Marco Vale">
+            <div><h3>Marco Vale</h3><span>Sous Chef</span><p>Leads the savory line with calm timing, seafood expertise, and bold aromatics.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section section-pad" id="gallery">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Gallery</p>
+          <h2>Glimpses from the dining room.</h2>
+        </div>
+        <div class="gallery-grid">
+          <button class="gallery-item reveal" type="button"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Elegant restaurant interior"></button>
+          <button class="gallery-item reveal" type="button"><img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=85" alt="Restaurant table setting"></button>
+          <button class="gallery-item reveal" type="button"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=85" alt="Gourmet dish"></button>
+          <button class="gallery-item reveal" type="button"><img src="https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=900&q=85" alt="Steak and wine"></button>
+          <button class="gallery-item reveal" type="button"><img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?auto=format&fit=crop&w=900&q=85" alt="Fine dining service"></button>
+          <button class="gallery-item reveal" type="button"><img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=85" alt="Luxury bar interior"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials section section-pad" id="reviews">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">Guest Reviews</p>
+          <h2>Warm words from recent evenings.</h2>
+        </div>
+        <div class="testimonial-shell reveal">
+          <button class="slider-btn" id="prev-review" type="button" aria-label="Previous review"><i data-lucide="chevron-left"></i></button>
+          <div class="testimonial-track" id="testimonial-track">
+            <article class="review-card active">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=200&q=85" alt="Review from Elena">
+              <div class="stars">★★★★★</div>
+              <p>"The room is gorgeous, but the service is what made the night feel rare. Every course arrived like a quiet little ceremony."</p>
+              <h3>Elena Park</h3>
+            </article>
+            <article class="review-card">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=85" alt="Review from Marcus">
+              <div class="stars">★★★★★</div>
+              <p>"Best tasting menu in the city. The truffle pasta and seafood plateau were flawless, and the wine pairing was brilliant."</p>
+              <h3>Marcus Lee</h3>
+            </article>
+            <article class="review-card">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=200&q=85" alt="Review from Sofia">
+              <div class="stars">★★★★★</div>
+              <p>"Elegant without feeling stiff. We booked for an anniversary and left already planning the next celebration."</p>
+              <h3>Sofia Grant</h3>
+            </article>
+          </div>
+          <button class="slider-btn" id="next-review" type="button" aria-label="Next review"><i data-lucide="chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section section-pad" id="contact">
+      <div class="container contact-layout">
+        <div class="contact-details reveal">
+          <p class="eyebrow">Visit Us</p>
+          <h2>Vtech Aurelia awaits.</h2>
+          <div class="contact-list">
+            <p><i data-lucide="map-pin"></i><span>Port-Harcourt, Nigeria</span></p>
+            <p><i data-lucide="clock"></i><span>Mon-Thu 5:00 PM-10:30 PM<br>Fri-Sat 5:00 PM-12:00 AM<br>Sun 4:00 PM-9:30 PM</span></p>
+            <p><i data-lucide="phone"></i><span>+2348068578671</span></p>
+            <p><i data-lucide="mail"></i><span>reservations@vtechaurelia.com</span></p>
+          </div>
+          <div class="socials" aria-label="Social links">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="Facebook">FB</a>
+            <a href="#" aria-label="X">X</a>
+          </div>
+        </div>
+        <div class="map-frame reveal" aria-label="Map showing Port-Harcourt, Nigeria location">
+          <iframe title="Vtech Aurelia map" src="https://www.google.com/maps?q=Port-Harcourt%2C%20Nigeria&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo footer-logo" href="#home"><span class="logo-mark">MA</span><span>Vtech Aurelia</span></a>
+        <p>Fine dining, seasonal cooking, and polished hospitality in the heart of the city.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#reservation">Reservations</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <form class="newsletter" id="newsletter-form">
+        <h3>Newsletter</h3>
+        <p>Receive seasonal menus, private dining notes, and special invitations.</p>
+        <div>
+          <input type="email" placeholder="Email address" required aria-label="Email address">
+          <button type="submit" aria-label="Subscribe"><i data-lucide="send"></i></button>
+        </div>
+      </form>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Vtech Aurelia. All rights reserved.</p>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="Facebook">FB</a>
+        <a href="#" aria-label="X">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="Gallery image preview">
+    <button class="lightbox-close" type="button" aria-label="Close preview"><i data-lucide="x"></i></button>
+    <img src="" alt="">
+  </div>
+
+  <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top"><i data-lucide="arrow-up"></i></button>
+
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
